@@ -1,0 +1,15 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Module10.Views.ContactDetailsPage"
+             Title="Contact Details"	 
+             NavigationPage.HasNavigationBar="True">
+    	   
+
+
+	<VerticalStackLayout Padding="20">
+        <Label Text="{Binding SelectedContact.Name}" FontSize="24" />
+        <Label Text="{Binding SelectedContact.Email}" />
+        <Label Text="{Binding SelectedContact.PhoneNumber}" />
+        <Label Text="{Binding SelectedContact.Description}" />
+    </VerticalStackLayout>
+</ContentPage>
